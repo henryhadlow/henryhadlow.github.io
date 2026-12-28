@@ -1,7 +1,7 @@
 # humanstxt.org/
 # The humans responsible & technology colophon
 
-This is the personal website of Henry Hadlow – @henryhadlow
+This is the personal website of Henry Hadlow
 
 ## Thanks
 
@@ -11,6 +11,4 @@ Thanks to [Jean Baptiste Morizot](http://cargocollective.com/jbmorizot/) for the
 
 - html5
 - css3
-- normalize.css
-- scss
-- jekyll
+- hosted on GitHub Pages

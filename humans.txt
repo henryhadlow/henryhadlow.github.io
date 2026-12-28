@@ -11,6 +11,4 @@ Thanks to [Jean Baptiste Morizot](http://cargocollective.com/jbmorizot/) for the
 
 - html5
 - css3
-- normalize.css
-- scss
-- jekyll
+- hosted on GitHub Pages

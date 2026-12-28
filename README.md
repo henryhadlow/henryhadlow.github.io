@@ -1,26 +1,19 @@
 # manofscience.co.uk
 
-Personal website and proto-folio of Henry Hadlow
+Personal website of Henry Hadlow. Plain HTML and CSS, with no build step.
 
-## Installing the build tools
+- `index.html` – the page
+- `style.css` – the styles
+- `404.html` – shown for missing pages
 
-```
-rbenv install
-bundle install
-```
-
-## Running the build tools
+## Previewing
 
 ```
-jekyll build
+python3 -m http.server 8000
 ```
+
+Then browse to [localhost:8000](http://localhost:8000).
 
 ## Deploying
 
-You’ll need a copy of `s3_website.yml`. This contains security credentials, so it’s not supplied in this repo.
-
-Then you can just type:
-
-```
-s3_website push
-```
+Push to `master`. GitHub Pages publishes it within a minute or two.

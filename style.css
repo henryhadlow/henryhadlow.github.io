@@ -90,6 +90,11 @@ a:active {
   font-style: normal;
 }
 
+cite {
+  font-family: "BluuNextBoldItalic", Times, "Times New Roman", serif;
+  font-style: italic;
+}
+
 .intro {
   font-size: 26px;
   line-height: 35px;
